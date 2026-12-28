@@ -49,3 +49,4 @@ avios	reference	Avios family rules. Move Avios, cheapest routes in from US curre
 flying-blue	reference	Flying Blue awards. Light, Standard and Flex fares, Promo Rewards timing, phone holds, child discount, Family pooling, 1 to 1 US transfer partners.		
 vrbo	hotels	VRBO whole-home, condo, and cabin search via Patchright. Complements Airbnb for group stays.	None (requires Patchright)	ghcr.io/borski/vrbo
 rooms-aero	hotels	Hotel award search across 7 loyalty programs via rooms.aero. Uses the same seats.aero key.	Seats.aero Pro or Partner	
+find-skills	orchestration	Find and install agent skills from the open skills ecosystem with the Skills CLI.		
