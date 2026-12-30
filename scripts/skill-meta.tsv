@@ -49,3 +49,6 @@ avios	reference	Avios family rules. Move Avios, cheapest routes in from US curre
 flying-blue	reference	Flying Blue awards. Light, Standard and Flex fares, Promo Rewards timing, phone holds, child discount, Family pooling, 1 to 1 US transfer partners.		
 vrbo	hotels	VRBO whole-home, condo, and cabin search via Patchright. Complements Airbnb for group stays.	None (requires Patchright)	ghcr.io/borski/vrbo
 rooms-aero	hotels	Hotel award search across 7 loyalty programs via rooms.aero. Uses the same seats.aero key.	Seats.aero Pro or Partner	
+smiles	reference	Smiles (GOL). Resgates em GOL e parceiras, validacao no Seats.aero, taxas fora do Seats.aero, crianca sem desconto, Livelo e Esfera, valor do milheiro em reais.		
+latam-pass	reference	LATAM Pass. Tarifas Light, Standard, Full e Premium, bilhete unico com conexao em GRU, limites do Seats.aero, crianca sem desconto, Livelo e Esfera, milheiro em reais.		
+azul-fidelidade	reference	Azul Fidelidade (ex TudoAzul). Diretos VCP para FLL e MCO, fonte azul no Seats.aero, domestico em dinheiro vs pontos, crianca sem desconto, Livelo e Esfera, milheiro em reais.		

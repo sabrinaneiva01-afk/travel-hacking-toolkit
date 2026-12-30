@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "last_updated": "2026-12-30",
+    "staleness_days": 365,
+    "description": "Example of what one user pays per 1,000 miles or points in each Brazilian-reachable program, in BRL. Read by the smiles, latam-pass and azul-fidelidade skills to turn an award into reais. Copy to data/br-milheiro.local.json (gitignored) and replace with your own costs. These are personal acquisition costs, not market valuations.",
+    "schema": {
+      "currency": "Always BRL.",
+      "programs": "Program key to the price paid for 1,000 miles or points, in BRL.",
+      "last_verified": "ISO date you last checked your own costs."
+    }
+  },
+  "currency": "BRL",
+  "programs": {
+    "smiles": 15.0,
+    "latam_pass": 23.0,
+    "azul_fidelidade": 14.0,
+    "avios": 55.0,
+    "copa_connectmiles": 55.0
+  },
+  "last_verified": "2026-12-30"
+}
