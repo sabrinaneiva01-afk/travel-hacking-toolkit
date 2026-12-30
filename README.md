@@ -76,7 +76,7 @@ agy plugin list    # should show travel-hacker, enabled
 
 The plugin then shows up in the App under **Customizations > Installed** and in the CLI's `/plugin` panel.
 
-You get the 54 skills (as `travel-hacker:<skill>`), the `travel-hacker` agent (`agy --agent travel-hacker`), the toolkit rules as an always-on plugin rule, and the 7 MCP servers (named `travel-hacker_<server>`). The plugin reads `.antigravity-plugin/plugin.json`, `mcp_config.json`, and `rules/AGENTS.md` from the repo root. The install is a copy, so rerun the install command to pick up updates.
+You get the 57 skills (as `travel-hacker:<skill>`), the `travel-hacker` agent (`agy --agent travel-hacker`), the toolkit rules as an always-on plugin rule, and the 7 MCP servers (named `travel-hacker_<server>`). The plugin reads `.antigravity-plugin/plugin.json`, `mcp_config.json`, and `rules/AGENTS.md` from the repo root. The install is a copy, so rerun the install command to pick up updates.
 
 Skills read API keys from your shell environment, the same as Claude Code. See [Configure API keys](#configure-api-keys). LiteAPI is the exception, because Antigravity MCP configs don't expand environment variables. Its server ships disabled. To use it, add your own entry with the key (this writes it in plain text to `~/.gemini/config/mcp_config.json`):
 
@@ -312,16 +312,19 @@ These skills carry the deep institutional knowledge that used to live in CLAUDE.
 | **avios** | Avios family rules. Move Avios, cheapest routes in from US currencies, Iberia off-peak, Qatar as a Seats.aero hint, Finnair fixed chart, cancellation fees. |
 | **award-holds** | Per-program rules for placing award flight tickets on hold. Covers 9 programs with holds (AA 24h online, LH 5 days, FB 3 days, CX 2 days, Turkish 2 days, Virgin Atlantic 1-2 days, ANA 2 days, Emirates 1 day, EVA online), Singapore as agent-discretionary, and the negative space (UA/AS/DL/Aeroplan/BA/Qatar/Korean/Etihad - many programs still do not allow holds). |
 | **award-sweet-spots** | Catalog of legendary, excellent, and good award redemptions with current rates and devaluation history. |
+| **azul-fidelidade** | Azul Fidelidade (ex TudoAzul). Diretos VCP para FLL e MCO, fonte azul no Seats.aero, domestico em dinheiro vs pontos, crianca sem desconto, Livelo e Esfera, milheiro em reais. |
 | **booking-guidance** | The booking flow, hold-before-transfer rule, phone numbers for major programs. |
 | **cabin-codes** | IATA cabin codes (F/J/W/Y) and saver fare class codes (X/I/O) for partner-bookable inventory. |
 | **fallback-and-resilience** | What to do when each tool fails. Tool-by-tool fallback paths. |
 | **flight-search-strategy** | The canonical multi-source search workflow. Source priority (Duffel > Ignav > Google Flights > others), market selection for international routes, source accuracy hierarchy, common failure modes. |
 | **flying-blue** | Flying Blue awards. Light, Standard and Flex fares, Promo Rewards timing, phone holds, child discount, Family pooling, 1 to 1 US transfer partners. |
 | **hotel-chains** | Maps brand names (Westin, Holiday Inn, etc.) to chain families and loyalty programs. |
+| **latam-pass** | LATAM Pass. Tarifas Light, Standard, Full e Premium, bilhete unico com conexao em GRU, limites do Seats.aero, crianca sem desconto, Livelo e Esfera, milheiro em reais. |
 | **lessons-learned** | Hard-won knowledge from real searches. The mandatory Seats.aero workflow, Southwest specifics, Companion Pass math, source accuracy, small-market caveats, Duffel limitations. Load before any award flight search. |
 | **partner-awards** | Which programs ticket which airlines (alliance + bilateral). Cross-references credit card currencies to booking programs. Reachability workflow. |
 | **points-valuations** | CPP formula, floor/ceiling rules, surcharge-heavy programs to avoid, transfer bonus considerations, Chase Points Boost dynamics, opportunity cost. |
 | **round-the-world** | RTW + Pacific Circle + Asia-Pacific Circle + regional distance-award reference. 13 active programs, 4 discontinued. |
+| **smiles** | Smiles (GOL). Resgates em GOL e parceiras, validacao no Seats.aero, taxas fora do Seats.aero, crianca sem desconto, Livelo e Esfera, valor do milheiro em reais. |
 | **status-match** | Per-program status match rules with lifetime / once-per-N-years warnings, free vs paid concierge distinction, real fees, plus card-granted renewable status as the alternative. |
 | **stopovers** | Per-program stopover rules for award redemptions. Includes Icelandair free stopover, Aeroplan, Alaska Atmos, Flying Blue, Singapore tiers, plus the negative space (BA, AA, Delta, JetBlue) that have no stopover programs. |
 | **transfer-bonuses** | Active credit card transfer bonuses with primary-source citations. Tells the agent the real effective ratio when transferring points during a promotion. |
